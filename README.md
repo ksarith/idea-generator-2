@@ -33,7 +33,7 @@ Each board has a **goal** that every step works toward. Seed it with a thought, 
   - **Hosted:** OpenRouter, Anthropic (official SDK) and OpenAI.
   - **Copilot models:** neither GitHub Copilot nor Microsoft Copilot has a completion API for apps, and GitHub Models was retired on 30 July 2026. GitHub points to Microsoft Foundry, so the models behind both Copilots are reached through the Azure OpenAI / Microsoft Foundry provider.
   - **Local:** Ollama, MLX (`mlx_lm.server`), LM Studio, or any OpenAI-compatible URL.
-- **Vet with CogitoEngine (optional).** A button on the idea card runs the idea through [CogitoEngine](https://github.com/ksarith) (a separate Python project): several agents press on it, ask questions and propose alternatives. You get open questions, refusals and counter-proposals, never a grade; nothing changes the jury's score. You choose which counter-proposals become seeds. Off unless `COGITO_DIR` points at a CogitoEngine checkout; capped by `COGITO_MAX_RUNS_PER_DAY` because Cogito's cost is not in the dollar budget.
+- **Vet with CogitoEngine (optional).** A button on the idea card runs the idea through [CogitoEngine](https://github.com/ksarith/CogitoEngine) (a separate Python project): several agents press on it, ask questions and propose alternatives. You get open questions, refusals and counter-proposals, never a grade; nothing changes the jury's score. You choose which counter-proposals become seeds. Off unless `COGITO_DIR` points at a CogitoEngine checkout; capped by `COGITO_MAX_RUNS_PER_DAY` because Cogito's cost is not in the dollar budget.
 - **Swedish and English** interface. Generated text follows the language of its seed.
 
 ## Run
